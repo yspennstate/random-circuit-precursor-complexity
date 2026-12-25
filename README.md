@@ -8,4 +8,4 @@ We study circuits of T Haar random two-qubit gates on uniformly random pairs of 
 
 Paper: [random-circuit-precursor-complexity.pdf](random-circuit-precursor-complexity.pdf)
 
-DOI: [10.5281/zenodo.25609851](https://doi.org/10.5281/zenodo.25609851)
+DOI: [10.5281/zenodo.25632195](https://doi.org/10.5281/zenodo.25632195)
