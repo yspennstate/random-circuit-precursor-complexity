@@ -1,0 +1,1396 @@
+{
+  "labels": {
+    "ntn:A": [
+      "2",
+      "5",
+      "section*.24"
+    ],
+    "ntn:AB": [
+      "6",
+      "11",
+      "section*.50"
+    ],
+    "ntn:Btau": [
+      "A.3",
+      "20",
+      "section*.95"
+    ],
+    "ntn:C": [
+      "1.1",
+      "1",
+      "section*.4"
+    ],
+    "ntn:Ceps": [
+      "1.2",
+      "3",
+      "section*.17"
+    ],
+    "ntn:D": [
+      "8",
+      "14",
+      "section*.58"
+    ],
+    "ntn:F": [
+      "5",
+      "9",
+      "section*.41"
+    ],
+    "ntn:Ftheta": [
+      "9",
+      "16",
+      "section*.69"
+    ],
+    "ntn:G": [
+      "1.2",
+      "2",
+      "section*.9"
+    ],
+    "ntn:Gamma": [
+      "6",
+      "9",
+      "section*.43"
+    ],
+    "ntn:Gn": [
+      "1.2",
+      "2",
+      "section*.10"
+    ],
+    "ntn:Gp": [
+      "1.3",
+      "2",
+      "section*.12"
+    ],
+    "ntn:Gt": [
+      "A.2",
+      "18",
+      "section*.82"
+    ],
+    "ntn:Hk": [
+      "6",
+      "12",
+      "section*.53"
+    ],
+    "ntn:Hr": [
+      "A.3",
+      "20",
+      "section*.94"
+    ],
+    "ntn:I": [
+      "1.1",
+      "1",
+      "section*.5"
+    ],
+    "ntn:J2": [
+      "A.3",
+      "19",
+      "section*.86"
+    ],
+    "ntn:KB": [
+      "5",
+      "8",
+      "section*.40"
+    ],
+    "ntn:Kj": [
+      "9",
+      "15",
+      "section*.67"
+    ],
+    "ntn:Kq": [
+      "6",
+      "10",
+      "section*.48"
+    ],
+    "ntn:Kz": [
+      "6",
+      "10",
+      "section*.46"
+    ],
+    "ntn:L0": [
+      "A.1",
+      "18",
+      "section*.79"
+    ],
+    "ntn:LG": [
+      "A.4",
+      "21",
+      "section*.102"
+    ],
+    "ntn:Lambda": [
+      "2",
+      "5",
+      "section*.19"
+    ],
+    "ntn:M": [
+      "1.1",
+      "1",
+      "section*.6"
+    ],
+    "ntn:Mset": [
+      "A.4",
+      "20",
+      "section*.99"
+    ],
+    "ntn:OP": [
+      "1.2",
+      "3",
+      "section*.16"
+    ],
+    "ntn:Phi": [
+      "1.2",
+      "2",
+      "section*.11"
+    ],
+    "ntn:Pi": [
+      "9",
+      "15",
+      "section*.66"
+    ],
+    "ntn:Pn": [
+      "2",
+      "5",
+      "section*.22"
+    ],
+    "ntn:Psi": [
+      "A.3",
+      "19",
+      "section*.90"
+    ],
+    "ntn:Q": [
+      "5",
+      "9",
+      "section*.42"
+    ],
+    "ntn:S": [
+      "2.3",
+      "6",
+      "section*.25"
+    ],
+    "ntn:T": [
+      "1.1",
+      "1",
+      "section*.1"
+    ],
+    "ntn:Te": [
+      "A.4",
+      "21",
+      "section*.103"
+    ],
+    "ntn:VWP": [
+      "1.1",
+      "1",
+      "section*.3"
+    ],
+    "ntn:We": [
+      "2",
+      "5",
+      "section*.23"
+    ],
+    "ntn:Y": [
+      "4",
+      "8",
+      "section*.37"
+    ],
+    "ntn:Y9": [
+      "A.2",
+      "18",
+      "section*.81"
+    ],
+    "ntn:Yp": [
+      "5.2",
+      "8",
+      "section*.38"
+    ],
+    "ntn:Z": [
+      "4",
+      "8",
+      "section*.36"
+    ],
+    "ntn:Zp": [
+      "7",
+      "13",
+      "section*.57"
+    ],
+    "ntn:Zrej": [
+      "A.3",
+      "20",
+      "section*.98"
+    ],
+    "ntn:a": [
+      "3",
+      "6",
+      "section*.28"
+    ],
+    "ntn:aconst": [
+      "1.2",
+      "3",
+      "section*.18"
+    ],
+    "ntn:alphap": [
+      "8",
+      "15",
+      "section*.59"
+    ],
+    "ntn:at": [
+      "A.3",
+      "19",
+      "section*.89"
+    ],
+    "ntn:azero": [
+      "3",
+      "6",
+      "section*.30"
+    ],
+    "ntn:betaF": [
+      "A.4",
+      "21",
+      "section*.105"
+    ],
+    "ntn:bt": [
+      "A.3",
+      "19",
+      "section*.91"
+    ],
+    "ntn:cG": [
+      "6",
+      "10",
+      "section*.47"
+    ],
+    "ntn:cU": [
+      "9",
+      "15",
+      "section*.61"
+    ],
+    "ntn:chi": [
+      "A.2",
+      "18",
+      "section*.78"
+    ],
+    "ntn:cm": [
+      "7",
+      "13",
+      "section*.56"
+    ],
+    "ntn:d": [
+      "A.2",
+      "19",
+      "section*.83"
+    ],
+    "ntn:delta": [
+      "1.2",
+      "2",
+      "section*.7"
+    ],
+    "ntn:eh": [
+      "1.1",
+      "1",
+      "section*.2"
+    ],
+    "ntn:ell": [
+      "5",
+      "8",
+      "section*.39"
+    ],
+    "ntn:eta": [
+      "3.4",
+      "7",
+      "section*.34"
+    ],
+    "ntn:events": [
+      "9",
+      "15",
+      "section*.60"
+    ],
+    "ntn:f": [
+      "3",
+      "7",
+      "section*.32"
+    ],
+    "ntn:fM": [
+      "A.4",
+      "21",
+      "section*.101"
+    ],
+    "ntn:gap": [
+      "A.3",
+      "19",
+      "section*.85"
+    ],
+    "ntn:gn": [
+      "A.2",
+      "18",
+      "section*.80"
+    ],
+    "ntn:ideal": [
+      "9",
+      "15",
+      "section*.65"
+    ],
+    "ntn:kappa0": [
+      "A.4",
+      "21",
+      "section*.104"
+    ],
+    "ntn:kept": [
+      "6",
+      "11",
+      "section*.49"
+    ],
+    "ntn:kk": [
+      "A.4",
+      "21",
+      "section*.100"
+    ],
+    "ntn:lambda": [
+      "1.1",
+      "2",
+      "section*.8"
+    ],
+    "ntn:laws": [
+      "3",
+      "6",
+      "section*.26"
+    ],
+    "ntn:lt": [
+      "A.3",
+      "20",
+      "section*.96"
+    ],
+    "ntn:m0": [
+      "A.3",
+      "19",
+      "section*.87"
+    ],
+    "ntn:mB": [
+      "A.1",
+      "18",
+      "section*.77"
+    ],
+    "ntn:mchain": [
+      "3",
+      "7",
+      "section*.35"
+    ],
+    "ntn:net": [
+      "A.4",
+      "21",
+      "section*.106"
+    ],
+    "ntn:nu": [
+      "9",
+      "15",
+      "section*.63"
+    ],
+    "ntn:nu0": [
+      "A.3",
+      "19",
+      "section*.88"
+    ],
+    "ntn:omega": [
+      "1.3",
+      "3",
+      "section*.14"
+    ],
+    "ntn:pB": [
+      "A",
+      "18",
+      "section*.76"
+    ],
+    "ntn:phiN": [
+      "2",
+      "5",
+      "section*.21"
+    ],
+    "ntn:products": [
+      "1.2",
+      "3",
+      "section*.15"
+    ],
+    "ntn:pt": [
+      "A.3",
+      "20",
+      "section*.97"
+    ],
+    "ntn:pw": [
+      "3",
+      "7",
+      "section*.31"
+    ],
+    "ntn:qm": [
+      "7",
+      "12",
+      "section*.54"
+    ],
+    "ntn:r": [
+      "2",
+      "5",
+      "section*.20"
+    ],
+    "ntn:sfW": [
+      "9",
+      "16",
+      "section*.68"
+    ],
+    "ntn:sn": [
+      "6.5",
+      "12",
+      "section*.51"
+    ],
+    "ntn:supp": [
+      "3",
+      "6",
+      "section*.27"
+    ],
+    "ntn:sx": [
+      "1.3",
+      "2",
+      "section*.13"
+    ],
+    "ntn:tau": [
+      "7",
+      "12",
+      "section*.55"
+    ],
+    "ntn:tr": [
+      "A",
+      "18",
+      "section*.75"
+    ],
+    "ntn:uv": [
+      "3",
+      "7",
+      "section*.33"
+    ],
+    "ntn:varrho": [
+      "6.1",
+      "9",
+      "section*.45"
+    ],
+    "ntn:w": [
+      "3",
+      "6",
+      "section*.29"
+    ],
+    "ntn:word": [
+      "9",
+      "15",
+      "section*.62"
+    ],
+    "ntn:yt": [
+      "A.3",
+      "19",
+      "section*.92"
+    ],
+    "ntn:zt": [
+      "A.2",
+      "19",
+      "section*.84"
+    ],
+    "sec:approx": [
+      "A",
+      "18",
+      "appendix.A"
+    ],
+    "sec:calls": [
+      "9",
+      "15",
+      "section.9"
+    ],
+    "sec:circuit": [
+      "4",
+      "8",
+      "section.4"
+    ],
+    "sec:dim": [
+      "2",
+      "5",
+      "section.2"
+    ],
+    "sec:gossip": [
+      "6",
+      "9",
+      "section.6"
+    ],
+    "sec:model": [
+      "1.1",
+      "1",
+      "subsection.1.1"
+    ],
+    "sec:precursor": [
+      "5",
+      "8",
+      "section.5"
+    ],
+    "sec:products": [
+      "8",
+      "14",
+      "section.8"
+    ],
+    "sec:results": [
+      "1.2",
+      "1",
+      "subsection.1.2"
+    ],
+    "sec:strings": [
+      "3",
+      "6",
+      "section.3"
+    ],
+    "sec:window": [
+      "7",
+      "12",
+      "section.7"
+    ]
+  },
+  "pdf": "5b116a3e76631dd21a204bf47829adbedf3c99d9b3601fbdae1c03d4f3691395",
+  "review": {
+    "items": {
+      "64:M@sec:gossip": {
+        "reason": "local abbreviation for the number of kept gates, stated at this place",
+        "row": 0
+      },
+      "64:V": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "64:V@sec:approx": {
+        "reason": "local name for a product of gates inside the approximation statements",
+        "row": 0
+      },
+      "64:i@sec:gossip": {
+        "reason": "times of the calls of the relay in the gossip argument",
+        "row": 48
+      },
+      "64:q@sec:gossip": {
+        "reason": "bound summation or enumeration index inside one formula",
+        "row": 0
+      },
+      "66:I_0@sec:calls": {
+        "reason": "particular ideals of events in the program argument",
+        "row": 64
+      },
+      "66:I_{m+1}@sec:calls": {
+        "reason": "particular ideals of events in the program argument",
+        "row": 64
+      },
+      "66:J_1@sec:gossip": {
+        "reason": "kept gates, pairs and qubit sets listed in this row",
+        "row": 104
+      },
+      "66:R_K@sec:precursor": {
+        "reason": "objects of the block argument built from the time K",
+        "row": 37
+      },
+      "66:U_{t+1}@sec:approx": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "66:\\mathcalA_1@sec:approx": {
+        "reason": "one of the actions numbered in this row",
+        "row": 98
+      },
+      "66:d_0@sec:strings": {
+        "reason": "a value of the potential in the proof of the chain lemma",
+        "row": 47
+      },
+      "66:d_1@sec:strings": {
+        "reason": "first value of the sequence in this row",
+        "row": 30
+      },
+      "70:A^{(j)}_{t,\\sigma}": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:A_{t',\\sigma'}": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:B_1": {
+        "reason": "times and insertions of the program at particular indices",
+        "row": 59
+      },
+      "70:B_m": {
+        "reason": "times and insertions of the program at particular indices",
+        "row": 59
+      },
+      "70:D_i": {
+        "reason": "another of the sets of tangent strings in this row",
+        "row": 44
+      },
+      "70:F^\\dg": {
+        "reason": "adjoint of the product of gates in this row",
+        "row": 38
+      },
+      "70:F_t^\\dg": {
+        "reason": "adjoint of the product of gates in this row",
+        "row": 38
+      },
+      "70:G'_n": {
+        "reason": "the random variable of this row written with its prime",
+        "row": 15
+      },
+      "70:I'": {
+        "reason": "particular ideals of events in the program argument",
+        "row": 64
+      },
+      "70:I_K": {
+        "reason": "objects of the block argument built from the time K",
+        "row": 37
+      },
+      "70:I_T": {
+        "reason": "light cone of this row at another time",
+        "row": 6
+      },
+      "70:I_m": {
+        "reason": "particular ideals of events in the program argument",
+        "row": 64
+      },
+      "70:I_{j-1}": {
+        "reason": "light cone of this row at another time",
+        "row": 6
+      },
+      "70:I_{t-1}": {
+        "reason": "light cone of this row at another time",
+        "row": 6
+      },
+      "70:J_{k-1}": {
+        "reason": "kept gates, pairs and qubit sets listed in this row",
+        "row": 104
+      },
+      "70:M^\\dg": {
+        "reason": "adjoint of a member of the net of circuits",
+        "row": 89
+      },
+      "70:M_T": {
+        "reason": "number of kept gates at the final time",
+        "row": 7
+      },
+      "70:P_T^\\dg": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "70:P_t": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "70:P_{t-1}": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "70:R^\\dg": {
+        "reason": "objects of the block argument built from the time K",
+        "row": 37
+      },
+      "70:R^{(j)}_{t-1}": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:R_0": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:R_j": {
+        "reason": "objects of the block argument built from the time K",
+        "row": 37
+      },
+      "70:R_s": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:R_{j-1}": {
+        "reason": "objects of the block argument built from the time K",
+        "row": 37
+      },
+      "70:R_{m-1}": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:R_{s-1}": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:R_{t-1}": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:S_t": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 25
+      },
+      "70:S_{s+1}": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 25
+      },
+      "70:S_{t'}": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 25
+      },
+      "70:T_i": {
+        "reason": "a gate number of one of the several circuits",
+        "row": 18
+      },
+      "70:U_{t+1}^\\dg": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 24
+      },
+      "70:V^\\dg": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "70:V_K": {
+        "reason": "objects of the block argument built from the time K",
+        "row": 37
+      },
+      "70:V_K^\\dg": {
+        "reason": "objects of the block argument built from the time K",
+        "row": 37
+      },
+      "70:V_T": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "70:V_T^\\dg": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "70:V_t^\\dg": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "70:X^\\dg": {
+        "reason": "the unitary computed by the circuit in this local argument",
+        "row": 0
+      },
+      "70:X_1": {
+        "reason": "a Pauli matrix on one named qubit",
+        "row": 21
+      },
+      "70:Z_1": {
+        "reason": "the circuit, its adjoint, or the precursor at an earlier time",
+        "row": 3
+      },
+      "70:Z_v": {
+        "reason": "a Pauli matrix on one named qubit",
+        "row": 21
+      },
+      "70:Z_{a_j}": {
+        "reason": "times and insertions of the program at particular indices",
+        "row": 59
+      },
+      "70:\\alpha^2": {
+        "reason": "square of the constant introduced in this row",
+        "row": 56
+      },
+      "70:\\barZ^{\\nu-1}": {
+        "reason": "side labels and two-state operators introduced with the insertions",
+        "row": 65
+      },
+      "70:\\beta^{-1}": {
+        "reason": "inverse temperature and variance under the weights of this row",
+        "row": 91
+      },
+      "70:\\chi_{e_t}": {
+        "reason": "the indicator of this row at the pair of gate t",
+        "row": 69
+      },
+      "70:\\dg": {
+        "reason": "standard dagger for the adjoint of an operator",
+        "row": 0
+      },
+      "70:\\lambda^3": {
+        "reason": "power of the parameter used in the gossip estimate",
+        "row": 51
+      },
+      "70:\\lambda^{-1}": {
+        "reason": "inverse, start value and power of the matrices in this row",
+        "row": 81
+      },
+      "70:\\mathbbF_2^4": {
+        "reason": "standard field with two elements, fourth power",
+        "row": 0
+      },
+      "70:\\mathbbR": {
+        "reason": "standard field of real numbers in this formula",
+        "row": 0
+      },
+      "70:\\mathcalA": {
+        "reason": "conjugation by a random gate inside the averaged operator",
+        "row": 76
+      },
+      "70:\\mathcalA_\\rmmix": {
+        "reason": "product of the actions taken over the mixing indices",
+        "row": 78
+      },
+      "70:\\mathcalG^\\dg": {
+        "reason": "adjoint of the circuit or isometry introduced with the ancillas",
+        "row": 55
+      },
+      "70:\\mathcalK_x": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      },
+      "70:\\mathrm{Re}": {
+        "reason": "standard real part of a complex number",
+        "row": 0
+      },
+      "70:\\mathrm{Var}_\\rho": {
+        "reason": "inverse temperature and variance under the weights of this row",
+        "row": 91
+      },
+      "70:\\mathrm{diag}": {
+        "reason": "standard diagonal matrix notation for two entries",
+        "row": 0
+      },
+      "70:\\mathrm{id}": {
+        "reason": "standard identity map on the space of operators",
+        "row": 0
+      },
+      "70:\\mathrm{tr}": {
+        "reason": "the normalised trace defined in this row",
+        "row": 66
+      },
+      "70:\\mathsfA^{-1/2}": {
+        "reason": "inverse, start value and power of the matrices in this row",
+        "row": 81
+      },
+      "70:\\mathsfH_\\rmstart": {
+        "reason": "inverse, start value and power of the matrices in this row",
+        "row": 81
+      },
+      "70:\\mathsfJ_b^\\dg": {
+        "reason": "adjoint of the circuit or isometry introduced with the ancillas",
+        "row": 55
+      },
+      "70:\\mathsfT_\\tau^{d-1}": {
+        "reason": "variable and power of the operators in this row",
+        "row": 99
+      },
+      "70:\\mathsfT_{e_t}": {
+        "reason": "the one gate average of this row at gate t",
+        "row": 100
+      },
+      "70:\\mathsfW_0": {
+        "reason": "the products between an event and a time, at particular indices",
+        "row": 62
+      },
+      "70:\\mathsfW_0^\\dg": {
+        "reason": "the products between an event and a time, at particular indices",
+        "row": 62
+      },
+      "70:\\mathsfW_j": {
+        "reason": "the products between an event and a time, at particular indices",
+        "row": 62
+      },
+      "70:\\mathsfW_{m+1}": {
+        "reason": "the products between an event and a time, at particular indices",
+        "row": 62
+      },
+      "70:\\phi": {
+        "reason": "arbitrary test function in the integration by parts identity",
+        "row": 0
+      },
+      "70:\\phi'": {
+        "reason": "arbitrary test function in the integration by parts identity",
+        "row": 0
+      },
+      "70:\\pi_k": {
+        "reason": "the growth probabilities of this row at another level",
+        "row": 40
+      },
+      "70:\\sigma'": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 23
+      },
+      "70:\\sigma_p": {
+        "reason": "a form of the symbol in this row, carrying an index, adjoint or power",
+        "row": 23
+      },
+      "70:\\tau": {
+        "reason": "variable and power of the operators in this row",
+        "row": 99
+      },
+      "70:\\tau_k": {
+        "reason": "the waiting times and their sums at another index",
+        "row": 41
+      },
+      "70:\\theta_n": {
+        "reason": "the waiting times and their sums at another index",
+        "row": 41
+      },
+      "70:\\varepsilon": {
+        "reason": "accuracy parameter of the approximate complexity, or its square",
+        "row": 45
+      },
+      "70:\\varepsilon^2": {
+        "reason": "accuracy parameter of the approximate complexity, or its square",
+        "row": 45
+      },
+      "70:b_m": {
+        "reason": "side labels and two-state operators introduced with the insertions",
+        "row": 65
+      },
+      "70:d_{m_0-1}": {
+        "reason": "a value of the potential in the proof of the chain lemma",
+        "row": 47
+      },
+      "70:d_{m_1-1}": {
+        "reason": "a value of the potential in the proof of the chain lemma",
+        "row": 47
+      },
+      "70:d_{w-1}": {
+        "reason": "a value of the potential in the proof of the chain lemma",
+        "row": 47
+      },
+      "70:e^s": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^x": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-cT/(n\\logn)}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-c_0n}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{-|J|/16}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{2i\\sigma\\nu\\theta}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{\\lambdaC_0/4}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{\\lambdaC_0}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{i\\theta\\barX}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{i\\theta}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e^{s_n}": {
+        "reason": "exponential written out in full from quantities which have their own rows",
+        "row": 0
+      },
+      "70:e_j": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:e_m": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:e_s": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:f_1": {
+        "reason": "kept gates, pairs and qubit sets listed in this row",
+        "row": 104
+      },
+      "70:f_R": {
+        "reason": "kept gates, pairs and qubit sets listed in this row",
+        "row": 104
+      },
+      "70:g_R": {
+        "reason": "gates of the arbitrary program in the definition of complexity",
+        "row": 4
+      },
+      "70:g_e^\\dg": {
+        "reason": "adjoint of the gate carried by an event",
+        "row": 57
+      },
+      "70:g_j": {
+        "reason": "gates of the arbitrary program in the definition of complexity",
+        "row": 4
+      },
+      "70:g_k": {
+        "reason": "kept gates, pairs and qubit sets listed in this row",
+        "row": 104
+      },
+      "70:h": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h^\\dg": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_1": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_K": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_T": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_j": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_j^\\dg": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_s": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_s^\\dg": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_t^\\dg": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_{K+1}": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_{T_j}": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_{t'-1}": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_{t+1}": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:h_{t-1}": {
+        "reason": "one of the random gates or pairs, another index or adjoint",
+        "row": 2
+      },
+      "70:i_1": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      },
+      "70:i_j": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      },
+      "70:i_k": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      },
+      "70:i_{j+1}": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      },
+      "70:i_{k+1}": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      },
+      "70:j": {
+        "reason": "bound summation or enumeration index inside one formula",
+        "row": 0
+      },
+      "70:l": {
+        "reason": "bound summation or enumeration index inside one formula",
+        "row": 0
+      },
+      "70:n^2": {
+        "reason": "the number of qubits to an explicit power",
+        "row": 1
+      },
+      "70:n^{-1/2}": {
+        "reason": "the number of qubits to an explicit power",
+        "row": 1
+      },
+      "70:n^{-a}": {
+        "reason": "power of the qubit number with the positive constant",
+        "row": 12
+      },
+      "70:p": {
+        "reason": "the two transition probabilities written with the letter p",
+        "row": 29
+      },
+      "70:q_k": {
+        "reason": "the growth probabilities of this row at another level",
+        "row": 40
+      },
+      "70:t'": {
+        "reason": "bound summation or enumeration index inside one formula",
+        "row": 0
+      },
+      "70:t_0": {
+        "reason": "times and insertions of the program at particular indices",
+        "row": 59
+      },
+      "70:t_1": {
+        "reason": "times and insertions of the program at particular indices",
+        "row": 59
+      },
+      "70:t_m": {
+        "reason": "times and insertions of the program at particular indices",
+        "row": 59
+      },
+      "70:t_{m+1}": {
+        "reason": "times and insertions of the program at particular indices",
+        "row": 59
+      },
+      "70:target-row-11@ntn:Gn": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 11
+      },
+      "70:target-row-13@ntn:OP": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 13
+      },
+      "70:target-row-14@ntn:Phi": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 14
+      },
+      "70:target-row-15@ntn:Gp": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 15
+      },
+      "70:target-row-16@ntn:sx": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 16
+      },
+      "70:target-row-17@ntn:omega": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 17
+      },
+      "70:target-row-18@ntn:products": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 18
+      },
+      "70:target-row-19@ntn:Lambda": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 19
+      },
+      "70:target-row-1@ntn:T": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 1
+      },
+      "70:target-row-20@ntn:r": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 20
+      },
+      "70:target-row-21@ntn:Pn": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 21
+      },
+      "70:target-row-25@ntn:S": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 25
+      },
+      "70:target-row-28@ntn:w": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 28
+      },
+      "70:target-row-29@ntn:pw": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 29
+      },
+      "70:target-row-2@ntn:eh": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 2
+      },
+      "70:target-row-31@ntn:uv": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 31
+      },
+      "70:target-row-37@ntn:KB": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 37
+      },
+      "70:target-row-3@ntn:VWP": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 3
+      },
+      "70:target-row-40@ntn:qm": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 40
+      },
+      "70:target-row-41@ntn:tau": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 41
+      },
+      "70:target-row-44@ntn:D": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 44
+      },
+      "70:target-row-45@ntn:Ceps": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 45
+      },
+      "70:target-row-4@ntn:C": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 4
+      },
+      "70:target-row-54@ntn:varrho": {
+        "reason": "the link lands on the count of further persons in the same gossip statement",
+        "row": 54
+      },
+      "70:target-row-55@ntn:cG": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 55
+      },
+      "70:target-row-56@ntn:sn": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 56
+      },
+      "70:target-row-57@ntn:events": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 57
+      },
+      "70:target-row-58@ntn:cU": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 58
+      },
+      "70:target-row-5@ntn:Pn": {
+        "reason": "standard identity operator, first needed for the strings introduced there",
+        "row": 5
+      },
+      "70:target-row-64@ntn:ideal": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 64
+      },
+      "70:target-row-65@ntn:Kj": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 65
+      },
+      "70:target-row-68@ntn:mB": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 68
+      },
+      "70:target-row-69@ntn:chi": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 69
+      },
+      "70:target-row-6@ntn:I": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 6
+      },
+      "70:target-row-70@ntn:L0": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 70
+      },
+      "70:target-row-71@ntn:gn": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 71
+      },
+      "70:target-row-72@ntn:Y9": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 72
+      },
+      "70:target-row-75@ntn:zt": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 75
+      },
+      "70:target-row-76@ntn:gap": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 76
+      },
+      "70:target-row-77@ntn:J2": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 77
+      },
+      "70:target-row-78@ntn:m0": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 78
+      },
+      "70:target-row-79@ntn:nu0": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 79
+      },
+      "70:target-row-7@ntn:M": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 7
+      },
+      "70:target-row-81@ntn:Psi": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 81
+      },
+      "70:target-row-85@ntn:lt": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 85
+      },
+      "70:target-row-90@ntn:kk": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 90
+      },
+      "70:target-row-93@ntn:net": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 93
+      },
+      "70:target-row-94@ntn:Ceps": {
+        "reason": "generic positive constants, fixed anew in each statement which uses them",
+        "row": 94
+      },
+      "70:target-row-95@ntn:phiN": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 95
+      },
+      "70:target-row-97@ntn:Kj": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 97
+      },
+      "70:target-row-98@ntn:Hr": {
+        "reason": "the link lands on the passage which introduces the symbols of this row",
+        "row": 98
+      },
+      "70:target-row-9@ntn:delta": {
+        "reason": "standard probability and expectation over the random gates of the theorems",
+        "row": 9
+      },
+      "70:u": {
+        "reason": "bound summation or enumeration index inside one formula",
+        "row": 0
+      },
+      "70:w_0": {
+        "reason": "the letter count of a string at a given time",
+        "row": 28
+      },
+      "70:w_T": {
+        "reason": "the letter count of a string at a given time",
+        "row": 28
+      },
+      "70:w_t": {
+        "reason": "the letter count of a string at a given time",
+        "row": 28
+      },
+      "70:y": {
+        "reason": "dummy real variable inside a limit statement",
+        "row": 0
+      },
+      "70:y_1": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      },
+      "70:y_{j-1}": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      },
+      "70:z": {
+        "reason": "partners, call times and item sets of the relay in the gossip argument",
+        "row": 48
+      }
+    },
+    "source": "0182f890f02293620fa22cf05f9de51fd30b54f77866bf149b50b8ddd4e99012"
+  },
+  "source": "0182f890f02293620fa22cf05f9de51fd30b54f77866bf149b50b8ddd4e99012",
+  "version": "1.0"
+}

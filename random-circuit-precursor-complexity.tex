@@ -45,7 +45,7 @@
 \begin{document}
 
 \begin{abstract}
-We study circuits of $T$ Haar random two-qubit gates on uniformly random pairs of $n$ qubits. Write $V$ for such a circuit and $\C$ for the least number of two-qubit gates that implement a unitary exactly. When $T/n\to\infty$ and $T\le 2^n/n^2$ we show that $\C(V)\ge(1-o(1))T-n/3$ with high probability. For the precursor $P=V^{\dg}Z_1V$ we show that $2|I_T|-4\le\C(P)\le 2M_T-1$, where $I_T$ is the light cone of the first qubit, assumed to have at least four elements, and $M_T$ is the number of gates inside it. It follows that $\C(P)=(2+o(1))M_T$ with high probability when $T/n\to\infty$ and $2T/n-\log n\to-\infty$, that is, before the scrambling time $\frac n2\log n$. When $T/(n\log n)\to\infty$ and $T\le2^n/n^2$ we show that $(1-o(1))T-n/3\le\C(P)\le 2T-n\log n+O_{\PP}(n)$. The upper bound has the form predicted by the switchback effect, but the lower bounds after the scrambling time do not prove the delay $n\log n$. For programs which call unknown gates forwards and backwards we determine the least number of calls exactly, also with several insertions, and there the delay is a theorem. Finally, with a fixed error smaller than one, the approximate complexity of the precursor is at least of order $T/\log T$.
+We study circuits of $T$ Haar random two-qubit gates on uniformly random pairs of $n$ qubits. Write $V$ for such a circuit and $\C$ for the least number of two-qubit gates that implement a unitary exactly. When $T/n\to\infty$ and $T\le 2^n/n^2$ we show that $\C(V)\ge(1-o(1))T-n/3$ with high probability. For the precursor $P=V^{\dg}Z_1V$ we show that $2|I_T|-4\le\C(P)\le 2M_T-1$, where $I_T$ is the light cone of the first qubit, assumed to have at least four elements, and $M_T$ is the number of gates inside it. It follows that $\C(P)=(2+o(1))M_T$ with high probability when $T/n\to\infty$ and $2T/n-\log n\to-\infty$, that is, before the scrambling time $\frac n2\log n$. When $T/(n\log n)\to\infty$ and $T\le2^n/n^2$ we show that $(1-o(1))T-n/3\le\C(P)\le 2T-n\log n+O_{\PP}(n)$. The upper bound has the form predicted by the switchback effect, but the lower bounds after the scrambling time do not prove the delay $n\log n$. For programs which call unknown gates forwards and backwards we determine the least number of calls exactly, also with several insertions, and there the delay is a theorem. Finally, for a fixed error smaller than one, with high probability when $T/(n\log n)\to\infty$ and $T\le4^n$, the approximate complexity of the precursor is at least of order $T/\log T$.
 \end{abstract}
 
 \maketitle
@@ -53,7 +53,7 @@ We study circuits of $T$ Haar random two-qubit gates on uniformly random pairs o
 \section{Introduction}\label{sec:intro}
 
 \subsection{The model}\label{sec:model}
-Fix $n\ge10$ qubits, labelled $1,\dots,n$, and a number $T$\phantomsection\label{ntn:T} of gates. Choose pairs $e_1,\dots,e_T$ of qubits independently and uniformly among the $\binom n2$ pairs, and choose $h_t\in SU(4)$ independently according to Haar measure, acting on the qubits of $e_t$\phantomsection\label{ntn:eh}. Put
+Fix $n\ge10$ qubits, labelled $1,\dots,n$, and a number $T$ of gates. Choose pairs $e_1,\dots,e_T$ of qubits independently and uniformly among the $\binom n2$ pairs,\phantomsection\label{ntn:T} and choose $h_t\in SU(4)$ independently according to Haar measure, acting on the qubits of $e_t$\phantomsection\label{ntn:eh}. Put
 \begin{equation}\label{eq:model}
 V_t=h_1h_2\cdots h_t,\qquad W=Z_1,\qquad P_T=V_T^{\dg}WV_T ,
 \end{equation}
@@ -159,7 +159,7 @@ The upper bound of Theorem \ref{thm:precursor} has exactly this form, and it fol
 \end{figure}
 
 \subsection{Earlier work and method}\label{sec:earlier}
-Haferkamp, Faist, Kothakonda, Eisert and Yunger Halpern \cite[Theorem~1]{HFKEY} proved that a circuit of $R$ Haar random gates made of consecutive blocks of $L$ gates, each containing a backwards light cone, has exact complexity at least $R/(9L)-n/3$ almost surely; see also \cite{Li22}. For uniformly random pairs a block of this kind typically has of the order of $n\log n$ gates. For approximate complexity with constant error, Chen et al.\ \cite[Corollary~1.9]{CHHLMT} proved a lower bound of order $T/n^4$ for all-to-all circuits with $T\le O(2^{n/2})$, and Li \cite[eq.~(1.2)]{Li26} a lower bound of order $T/\log T$ for $2\le T\le4^n-1$, which therefore holds for exact complexity as well. Theorem \ref{thm:circuit} concerns exact complexity only, and there the constant in front of $T$ is one. Theorem \ref{thm:approx} gives the order $T/\log T$ for precursors by adapting \cite{Li26}. The lower bound of Theorem \ref{thm:gossip} comes from the gossip problem \cite{BS}; see also \cite{HMS}. The lower bound on the number of calls uses the polynomial method \cite{BBCMW}. The review \cite[Section~4.1]{BBCCHHY} asks whether arguments with random circuits can reproduce the switchback effect.
+Brown and Susskind \cite{BS18} conjectured that the complexity of a random circuit grows linearly for a time exponential in the number of qubits, and Brand\~ao, Chemissany, Hunter-Jones, Kueng and Preskill \cite{BCHKP} related approximate complexity to unitary designs and obtained from this lower bounds on its growth in random circuits. Haferkamp, Faist, Kothakonda, Eisert and Yunger Halpern \cite[Theorem~1]{HFKEY} proved that a circuit of $R$ Haar random gates made of consecutive blocks of $L$ gates, each containing a backwards light cone, has exact complexity at least $R/(9L)-n/3$ almost surely; see also \cite{Li22}. For uniformly random pairs a block of this kind typically has of the order of $n\log n$ gates. For approximate complexity with constant error, Chen et al.\ \cite[Corollary~1.9]{CHHLMT} proved a lower bound of order $T/n^4$ for all-to-all circuits with $T\le O(2^{n/2})$, and Li \cite[eq.~(1.2)]{Li26} a lower bound of order $T/\log T$ for $2\le T\le4^n-1$, which therefore holds for exact complexity as well. Theorem \ref{thm:circuit} concerns exact complexity only, and there the constant in front of $T$ is one. Theorem \ref{thm:approx} gives the order $T/\log T$ for precursors by adapting \cite{Li26}. The lower bound of Theorem \ref{thm:gossip} comes from the gossip problem \cite{BS}; see also \cite{HMS}. The lower bound on the number of calls uses the polynomial method \cite{BBCMW}. The review \cite[Section~4.1]{BBCCHHY} asks whether arguments with random circuits can reproduce the switchback effect.
 
 The growth of $|I_t|$ is the simplest epidemic on the complete graph, equivalently first passage percolation with exponential weights, and the Gumbel shifts it produces are classical \cite[Theorem~4]{Janson}; see \cite{BR} for more general epidemics.
 
@@ -189,11 +189,11 @@ For almost every $h\in SU(4)^L$ one has $\C(\Lambda(h))\ge(r-3n)/9$.
 The set of points where the rank is smaller than $r$ is a proper real algebraic subset, hence a null set. Every other point $h_0$ has a neighbourhood $U$ on which $\Lambda$ is a submersion onto an embedded submanifold $S$ of dimension $r$. Let \phantomsection\label{ntn:phiN}$R<(r-3n)/9$ and let $\varphi\colon N\to PU(2^n)$ be one of the maps of Lemma \ref{lem:count}, so that $\dim N<r$. Composing $\varphi$, on the preimage of a tubular neighbourhood of $S$, with the retraction onto $S$ gives a smooth map into $S$ from a manifold of dimension less than $r$, whose image is a null set of $S$ by Sard's theorem. Hence $\varphi(N)\cap S$ is a null set of $S$. Preimages of null sets under submersions are null, so $\{h\in U:\C(\Lambda(h))\le R\}$ is null. Countably many sets $U$ cover the points of rank $r$.
 \end{proof}
 
-It therefore suffices to find one point, Clifford or not, at which the rank is large. Let $\Pn$\phantomsection\label{ntn:Pn} be the set of the $4^n$ Pauli strings, and for a pair $e$ let $\mathcal W(e)$\phantomsection\label{ntn:We} be the nine strings supported on $e$ with a non-identity letter at both qubits. For $\sigma\in\mathcal W(e_t)$ define
+It therefore suffices to find one point, Clifford or not, at which the rank is large. Let $\Pn$\phantomsection\label{ntn:Pn} be the set of the $4^n$ Pauli strings, and for a pair $e$ let $\mathcal W(e)$\phantomsection\label{ntn:We} be the nine strings supported on $e$ with a non-identity letter at both qubits. For $\sigma\in\mathcal W(e_t)$ define\phantomsection\label{ntn:A}
 \begin{equation}\label{eq:A}
 U_t=h_th_{t+1}\cdots h_T,\qquad A_{t,\sigma}=U_t^{\dg}\,\sigma\,U_t,\qquad R_t=V_t^{\dg}WV_t .
 \end{equation}
-\phantomsection\label{ntn:A}
+
 
 \begin{lemma}\label{lem:tangent}
 Replace $h_t$ by $e^{i\theta\sigma}h_t$ and differentiate at $\theta=0$. Then $V_T^{\dg}\,\partial V_T=iA_{t,\sigma}$. If $\sigma$ anticommutes with $R_{t-1}$, then $(\partial P_T)P_T^{\dg}=-2iA_{t,\sigma}$. If all gates are Clifford, then each $A_{t,\sigma}$ is a Pauli string up to sign, and for $t<t'$ one has $A_{t',\sigma'}=\pm A_{t,\sigma}$ if and only if $S_{t'}=\pm\sigma'$, where
@@ -214,7 +214,7 @@ Distinct Pauli strings other than the identity are linearly independent. So the 
 We use two laws for sequences of Clifford gates.\phantomsection\label{ntn:laws}
 \begin{itemize}
 \item[\textup{(U)}] The pairs $e_s$ are uniform, the $h_s$ are uniform in the two-qubit Clifford group, and all are independent.
-\item[\textup{(L)}] Here $R_0=Z_1$, the pair $e_s$ is uniform among the pairs meeting $\supp R_{s-1}$, and, given $e_s$, the gate $h_s$ is uniform among the Clifford gates for which $R_s=h_s^{\dg}R_{s-1}h_s$ has a non-identity letter at both qubits of $e_s$.
+\item[\textup{(L)}] Here $R_0=Z_1$, the pair $e_s$ is uniform among the pairs meeting\phantomsection\label{ntn:supp} $\supp R_{s-1}$, and, given $e_s$, the gate $h_s$ is uniform among the Clifford gates for which $R_s=h_s^{\dg}R_{s-1}h_s$ has a non-identity letter at both qubits of $e_s$.
 \end{itemize}
 Under (L) the support of $R_s$ is the light cone, and the pairs have the law of the pairs of the kept gates, listed in order. In both cases let $S$ be a second string carried by the gates as in \eqref{eq:S}, started at a time $a$\phantomsection\label{ntn:a} at a non-identity string $S_a$ determined by the gates before $a$, with support inside $\supp R_{a-1}$ under (L). Then the support of $S_s$ stays inside $\supp R_{s-1}$. Step $s$ is a \emph{move} if $e_s$ meets $\supp S_s$, and $w_s$\phantomsection\label{ntn:w} is the number of non-identity letters of $S_s$.
 
@@ -223,7 +223,7 @@ Conditionally on the gates before $s$, on $e_s$, and on $s$ being a move, $S_{s+
 \end{lemma}
 
 \begin{proof}
-Under (U) a uniform Clifford gate maps a non-identity two-qubit string to a uniformly random one of the $15$, up to sign, and $9$ of them have two letters. Under (L) let $a_0$ and $b$ be the restrictions of $R_{s-1}$ and $S_s$ to $e_s$; both are non-identity. Let $a'$ be the image of $a_0$, which has two letters. If $b=a_0$ there is nothing to prove. Otherwise identify strings modulo sign with vectors of $\mathbb F_2^4$, with the symplectic form $\langle\cdot,\cdot\rangle$ that records commutation, so that two-qubit Clifford gates act as the symplectic group. We claim that the stabiliser of $a=a'$ is transitive on $\{b\ne0,a:\langle a,b\rangle=0\}$ and on $\{b:\langle a,b\rangle=1\}$. Granting this, the image $b'$ of $b$ is uniform in the set of those $c\ne0,a'$ with $\langle a',c\rangle=\langle a_0,b\rangle$. For $a'=ZZ$, $4$ of the $6$ such commuting strings and $4$ of the $8$ anticommuting strings have two letters, and local Clifford gates show that the counts do not depend on $a'$.
+Under (U) a uniform Clifford gate maps a non-identity two-qubit string to a uniformly random one of the $15$, up to sign, and $9$ of them have two letters. Under (L) let\phantomsection\label{ntn:azero} $a_0$ and $b$ be the restrictions of $R_{s-1}$ and $S_s$ to $e_s$; both are non-identity. Let $a'$ be the image of $a_0$, which has two letters. If $b=a_0$ there is nothing to prove. Otherwise identify strings modulo sign with vectors of $\mathbb F_2^4$, with the symplectic form $\langle\cdot,\cdot\rangle$ that records commutation, so that two-qubit Clifford gates act as the symplectic group. We claim that the stabiliser of $a=a'$ is transitive on $\{b\ne0,a:\langle a,b\rangle=0\}$ and on $\{b:\langle a,b\rangle=1\}$. Granting this, the image $b'$ of $b$ is uniform in the set of those $c\ne0,a'$ with $\langle a',c\rangle=\langle a_0,b\rangle$. For $a'=ZZ$, $4$ of the $6$ such commuting strings and $4$ of the $8$ anticommuting strings have two letters, and local Clifford gates show that the counts do not depend on $a'$.
 
 To prove the claim use the transvections $\tau_v(x)=x+\langle x,v\rangle v$, which are symplectic and fix $a$ when $\langle a,v\rangle=0$. Let $b,b'$ be distinct elements of one of the two sets. If $\langle b,b'\rangle=1$, then $\tau_{b+b'}$ fixes $a$ and maps $b$ to $b'$. If $\langle b,b'\rangle=0$, choose $c$ with $\langle b,c\rangle=\langle b',c\rangle=1$ and $\langle a,c\rangle=\langle a,b\rangle$. Such a $c$ exists: $a,b,b'$ are linearly independent unless $b'=a+b$, which forces $\langle a,b\rangle=0$, and then the three conditions are compatible. Now apply the case already treated to the pairs $b,c$ and $c,b'$.
 \end{proof}
@@ -369,7 +369,7 @@ For every sequence of pairs, almost every choice of the gates and every $q\in I_
 \end{lemma}
 
 \begin{proof}
-This is clear if $M_T=0$. Let $M=M_T\ge1$, let $g_1,\dots,g_M$ be the kept gates on the pairs $f_1,\dots,f_M$, and put $J_1=f_1=\{1,v\}$ and $J_k=J_{k-1}\cup f_k$. By Lemma \ref{lem:cancel} it suffices to find one choice of $g_1,\dots,g_M$ for which the claim holds, with a fixed $O_q$, in the form that a given Pauli string with support $I_T$ has a non-zero coefficient in $P_TO_qP_T$: this coefficient is a polynomial in the real and imaginary parts of the gates.
+This is clear if $M_T=0$. Let $M=M_T\ge1$,\phantomsection\label{ntn:kept} let $g_1,\dots,g_M$ be the kept gates on the pairs $f_1,\dots,f_M$, and put $J_1=f_1=\{1,v\}$ and $J_k=J_{k-1}\cup f_k$. By Lemma \ref{lem:cancel} it suffices to find one choice of $g_1,\dots,g_M$ for which the claim holds, with a fixed $O_q$, in the form that a given Pauli string with support $I_T$ has a non-zero coefficient in $P_TO_qP_T$: this coefficient is a polynomial in the real and imaginary parts of the gates.
 
 \phantomsection\label{ntn:AB}We choose the gates so that $P_T=(A+B)/\sqrt2$, where $A$ and $B$ are anticommuting Pauli strings (with signs) on $I_T$ which differ at every qubit of $I_T$. Choose $g_1$ with $g_1^{\dg}Z_1g_1=(Z_1Z_v+X_1)/\sqrt2$, which is possible because the right side is Hermitian, traceless and has square one. Then $A=Z_1Z_v$ and $B=X_1$ have the two properties on $J_1$. Suppose that they hold on $J_{k-1}$. If $f_k\subseteq J_{k-1}$ take $g_k=\Id$. Otherwise $f_k=\{a,b\}$ with $a\in J_{k-1}$ and $b\notin J_{k-1}$. If both $A$ and $B$ have a letter at $a$, choose $g_k$ as a one-qubit Clifford gate on $a$ turning these letters into $X$ and $Z$, followed by the controlled-not gate from $a$ to $b$, in the sense that $g_k^{\dg}(\,\cdot\,)g_k$ applies the first and then the second. The new letters on $(a,b)$ are $(X,X)$ and $(Z,\Id)$. If one of them, say $B$, is trivial at $a$, turn the letter of $A$ into $X$ and apply the same controlled-not gate, which gives $(X,X)$ and $(\Id,\Id)$. In both cases the two properties hold on $J_k$, and anticommutation is preserved under conjugation.
 
@@ -416,7 +416,7 @@ In the scrambling window Proposition \ref{prop:cone}(a) and Theorem \ref{thm:gos
 \begin{equation}\label{eq:gossipwindow}
 2\iota(x)-\varepsilon\ \le\ \frac{\C(P_T)}n\ \le\ 2\Phi(x)+\varepsilon .
 \end{equation}
-Thus in the lower bound of Theorem \ref{thm:window} the term $\iota(x)$ can be replaced by $2\iota(x)$. The ratio $\Phi/\iota$ is $1.19$ at $x=0$ and $1.012$ at $x=-3$ (Figure \ref{fig:gossipwindow}).
+The ratio $\Phi/\iota$ is $1.19$ at $x=0$ and $1.012$ at $x=-3$ (Figure \ref{fig:gossipwindow}).
 
 \begin{figure}[t]
 \centering
@@ -617,7 +617,7 @@ where the last term is absent in the first case. If moreover $T\le2^n$, the last
 \end{lemma}
 
 \begin{proof}
-Let $\vartheta>0$ be a small constant, $\lambda=\vartheta n$, and for a Hermitian $\mathsf H$ on $\mathfrak g_n$ let $\Psi(\mathsf H)=\lambda^{-1}\log(D^{-1}\mathrm{tr}\,e^{\lambda\mathsf H})$\phantomsection\label{ntn:Psi}. Start with $\mathsf H=\mathsf S=0$ and write $\mathsf A=96(1+\mathsf H)-\mathsf S$. For $t\in J$ in decreasing order do the following. First test (only in the second case; in the first case $b_t=1$): put $b_t=1$ if $\Psi(\mathsf H+\bar Y_t)\le\Psi(\mathsf H_{\rm start})+2^{20}/\nu_0$, where $\mathsf H_{\rm start}$ is the value of $\mathsf H$ at the start of the current block\phantomsection\label{ntn:bt}. If $b_t=1$, replace $\mathsf H$ by $\mathsf H+\bar Y_t$. Second test (if $b_t=1$): let $y_t=\mathrm{tr}(Y_t\mathsf A^{-1})$ with the new $\mathsf H$; put $a_t=1$ if $y_t\le\frac12$, and then add $Y_t$ to $\mathsf S$. If $b_t=0$ then $a_t=0$.
+Let $\vartheta>0$ be a small constant, $\lambda=\vartheta n$, and for a Hermitian $\mathsf H$ on $\mathfrak g_n$ let $\Psi(\mathsf H)=\lambda^{-1}\log(D^{-1}\mathrm{tr}\,e^{\lambda\mathsf H})$\phantomsection\label{ntn:Psi}. Start with $\mathsf H=\mathsf S=0$ and write $\mathsf A=96(1+\mathsf H)-\mathsf S$. For $t\in J$ in decreasing order do the following. First test (only in the second case; in the first case $b_t=1$): put $b_t=1$ if $\Psi(\mathsf H+\bar Y_t)\le\Psi(\mathsf H_{\rm start})+2^{20}/\nu_0$, where $\mathsf H_{\rm start}$ is the value of $\mathsf H$ at the start of the current block\phantomsection\label{ntn:bt}. If $b_t=1$, replace $\mathsf H$ by $\mathsf H+\bar Y_t$. Second test (if $b_t=1$): let\phantomsection\label{ntn:yt} $y_t=\mathrm{tr}(Y_t\mathsf A^{-1})$ with the new $\mathsf H$; put $a_t=1$ if $y_t\le\frac12$, and then add $Y_t$ to $\mathsf S$. If $b_t=0$ then $a_t=0$.
 
 \emph{The bound on $\mathsf S$.} A step with $b_t=1$ adds $96\bar Y_t\ge0$ to $\mathsf A$. If also $y_t\le\frac12$, the positive operator $\mathsf A^{-1/2}Y_t\mathsf A^{-1/2}$ has trace at most $\frac12$, so $Y_t\le\mathsf A/2$ and $\mathsf A$ stays positive. Hence $\mathsf S\le96(1+\mathsf H)$ at all times. In the second case each block raises $\Psi(\mathsf H)$ by at most $2^{20}/\nu_0$, so $\Psi(\mathsf H)\le2^{20}$ and $\|\mathsf H\|\le2^{20}+\lambda^{-1}\log D$. In the first case $\|\mathsf H\|\le|J|/(9d)\le1$. Since $\lambda^{-1}\log D\le(\log 4)/\vartheta$, we may take $\mathsf B=96(1+2^{20}+(\log4)/\vartheta)$\phantomsection\label{ntn:Bsel}.
 
@@ -637,7 +637,7 @@ because both diagonal entries of the difference are positive and its determinant
 
 By the Golden--Thompson inequality and \eqref{eq:block}, $\E\,e^{\lambda(\Psi(\mathsf H_{\rm start}+\mathsf H_r)-\Psi(\mathsf H_{\rm start}))}\le1+16\lambda d/D$. Markov's inequality bounds the conditional probability that the block contains a rejection by $16d\nu_0/(2^{20}D)\le2^{-16}|J|/D$. If more than $|J|/8$ indices are rejected, more than $\nu_0/8$ blocks contain a rejection, and this has probability at most $2^{\nu_0}(2^{-16}|J|/D)^{\nu_0/8}\le2^{-\nu_0}(|J|/D)^{\nu_0/8}$. If $T\le 2^n$ then $|J|/D\le 2^{-n+2}$.
 
-\emph{The second test.} Let $b_t=1$ and let $\mathsf A$ be the value before the step. Then $\E[y_t\mid\mathcal G_t]=\mathrm{tr}\bigl(\bar Y_t(\mathsf A+96\bar Y_t)^{-1}\bigr)\le\ell_t/96$, where $\ell_t=\log\det(\mathsf A+96\bar Y_t)-\log\det\mathsf A$, by concavity of $\log\det$\phantomsection\label{ntn:lt}. So the conditional probability of $a_t=0$ is at most $p_t=\ell_t/48$. An accepted $Y_t$ lowers $\log\det\mathsf A$ by at most $\log2$. Since $\mathsf A\le96(1+\mathsf H)$ at the end, $\sum\ell_t\le\log\det(1+\mathsf H)+\mathsf K\log2\le(1+\log 2)|J|$, so $\sum p_t\le 0.036\,|J|$. The number \phantomsection\label{ntn:Zrej}$\mathsf Z$ of indices with $b_t=1$, $a_t=0$ satisfies $\E\,\exp(\mathsf Z-(e-1)\sum p_t)\le1$, so $\PP(\mathsf Z\ge|J|/8)\le\exp(-|J|/8+0.062|J|)\le e^{-|J|/16}$.
+\emph{The second test.} Let $b_t=1$ and let $\mathsf A$ be the value before the step. Then $\E[y_t\mid\mathcal G_t]=\mathrm{tr}\bigl(\bar Y_t(\mathsf A+96\bar Y_t)^{-1}\bigr)\le\ell_t/96$, where $\ell_t=\log\det(\mathsf A+96\bar Y_t)-\log\det\mathsf A$, by concavity of $\log\det$\phantomsection\label{ntn:lt}. So the conditional probability of $a_t=0$ is at most\phantomsection\label{ntn:pt} $p_t=\ell_t/48$. An accepted $Y_t$ lowers $\log\det\mathsf A$ by at most $\log2$. Since $\mathsf A\le96(1+\mathsf H)$ at the end, $\sum\ell_t\le\log\det(1+\mathsf H)+\mathsf K\log2\le(1+\log 2)|J|$, so $\sum p_t\le 0.036\,|J|$. The number \phantomsection\label{ntn:Zrej}$\mathsf Z$ of indices with $b_t=1$, $a_t=0$ satisfies $\E\,\exp(\mathsf Z-(e-1)\sum p_t)\le1$, so $\PP(\mathsf Z\ge|J|/8)\le\exp(-|J|/8+0.062|J|)\le e^{-|J|/16}$.
 \end{proof}
 
 \subsection{Integration by parts}
@@ -653,7 +653,7 @@ Put $a'_t=a_t(1-z_t)$, with $a_t$ from Lemma \ref{lem:select}, and $\mathsf K'=\
 \[
 \nu=\PP(\mathsf K'<\mathsf k)\le\PP\bigl(\mathsf K<\tfrac34|J|\bigr)+\PP\Bigl(\sum_Jz_t\ge\tfrac35|J|\Bigr)\le C'\bigl(e^{-cT/(n\log n)}+e^{-c\max\{n,T/n^2\}}\bigr).
 \]
-Let $\partial_{t,\sigma}$ be the derivative at $s=0$ along $h_t\to h_te^{is\sigma}$. This flow preserves Haar measure and multiplies $V_T$ on the right by $e^{isX}$, $X=X_{t,\sigma}$. For $f_M=\mathrm{Re}\,\mathrm{tr}_n(M^{\dg}P_T)$ one finds
+Let $\partial_{t,\sigma}$ be the derivative at $s=0$ along $h_t\to h_te^{is\sigma}$. This flow preserves Haar measure and multiplies $V_T$ on the right by $e^{isX}$, $X=X_{t,\sigma}$. For\phantomsection\label{ntn:fM} $f_M=\mathrm{Re}\,\mathrm{tr}_n(M^{\dg}P_T)$ one finds
 \[
 \partial_{t,\sigma}f_M=\mathrm{Re}\,\mathrm{tr}_n(XE_M),\quad E_M=i(M^{\dg}P_T-P_TM^{\dg}),\qquad\partial_{t,\sigma}^2f_M=-2f_M+2\,\mathrm{Re}\,\mathrm{tr}_n(M^{\dg}XP_TX).
 \]
@@ -661,7 +661,7 @@ Let $\mathcal L=\sum_Ja'_t\frac19\sum_\sigma\partial_{t,\sigma}^2$ and $\Gamma(\
 \[
 \frac19\sum_{\sigma\in\mathcal W(e_t)}X_{t,\sigma}P_TX_{t,\sigma}=U_{t+1}^{\dg}\,\mathsf T_{e_t}(R_t)\,U_{t+1},\qquad\mathsf T_e(A)=\frac19\sum_{Q\in\mathcal W(e)}QAQ .
 \]
-The map \phantomsection\label{ntn:Te}$\mathsf T_e$ multiplies a string by $1$, $-\frac13$ or $\frac19$ according as it is non-trivial on none, one or both qubits of $e$. Hence $\|\mathsf T_{e_t}(R_t)\|_2^2\le\frac19+\frac89\chi_{e_t}(R_t)$. Conjugation by $h_t$ does not change $\chi_{e_t}$, so $\chi_{e_t}(R_t)=\chi_{e_t}(R_{t-1})$, and this is at most $1/8$ when $a'_t=1$. With $\kappa_0=\sqrt2/3<0.4715$ we obtain, on every circuit,
+The map \phantomsection\label{ntn:Te}$\mathsf T_e$ multiplies a string by $1$, $-\frac13$ or $\frac19$ according as it is non-trivial on none, one or both qubits of $e$. Hence $\|\mathsf T_{e_t}(R_t)\|_2^2\le\frac19+\frac89\chi_{e_t}(R_t)$. Conjugation by $h_t$ does not change $\chi_{e_t}$, so $\chi_{e_t}(R_t)=\chi_{e_t}(R_{t-1})$, and this is at most $1/8$ when $a'_t=1$. With\phantomsection\label{ntn:kappa0} $\kappa_0=\sqrt2/3<0.4715$ we obtain, on every circuit,
 \[
 -\mathcal Lf_M\ge2\mathsf K'(f_M-\kappa_0).
 \]
@@ -687,8 +687,9 @@ No external data were used. The programs for the figures and for the checks of S
 \url{https://yspennstate.github.io/math-brain/}.
 
 \section*{Acknowledgments}
-The author acknowledges the Math Brain~\cite{MathBrain,MathBrainPaper} and Brain Framework~\cite{BrainFramework}
-research infrastructure used during this study.
+This paper is part of a research project in which many AI agents, Claude (Anthropic) and OpenAI Codex, are connected to
+\href{https://github.com/yspennstate/math-brain-public}{Math Brain}~\cite{MathBrain,MathBrainPaper} and work inside the
+\href{https://github.com/yspennstate/brain-framework-public}{Brain Framework}~\cite{BrainFramework}.
 
 \section*{Funding}
 The research presented in this paper was supported by the European Research Council (ERC) under the European Union's Horizon Europe research and innovation programme (grant agreement No.~101041711), by the Simons Foundation as part of the
@@ -715,6 +716,10 @@ Statements taken from the literature are cited where they are used. The numerica
 
 \bibitem{BR} A.~D.~Barbour and G.~Reinert, \emph{Approximating the epidemic curve}, Electron. J. Probab. \textbf{18} (2013), no.~54. \href{https://arxiv.org/abs/1301.3288}{arXiv:1301.3288}.
 
+\bibitem{BCHKP} F.~G.~S.~L.~Brand\~ao, W.~Chemissany, N.~Hunter-Jones, R.~Kueng and J.~Preskill, \emph{Models of quantum complexity growth}, PRX Quantum \textbf{2} (2021), 030316. \href{https://arxiv.org/abs/1912.04297}{arXiv:1912.04297}.
+
+\bibitem{BS18} A.~R.~Brown and L.~Susskind, \emph{Second law of quantum complexity}, Phys. Rev. D \textbf{97} (2018), 086015. \href{https://arxiv.org/abs/1701.01107}{arXiv:1701.01107}.
+
 \bibitem{BSZ} A.~R.~Brown, L.~Susskind and Y.~Zhao, \emph{Quantum complexity and negative curvature}, \href{https://arxiv.org/abs/1608.02612}{arXiv:1608.02612}.
 
 \bibitem{CHHLMT} C.-F.~Chen, J.~Haah, J.~Haferkamp, Y.~Liu, T.~Metger and X.~Tan, \emph{Incompressibility and spectral gaps of random circuits}, \href{https://arxiv.org/abs/2406.07478}{arXiv:2406.07478}.
@@ -739,7 +744,7 @@ Statements taken from the literature are cited where they are used. The numerica
 
 \bibitem{MathBrain} Y.~Shmalo, \emph{Math Brain}, public software repository, 2026, \url{https://github.com/yspennstate/math-brain-public}.
 
-\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, preprint, 2026, \doi{10.5281/zenodo.24156239}.
+\bibitem{MathBrainPaper} Y.~Shmalo, \emph{Math Brain: shared, auditable memory for multi-agent mathematical research}, preprint, 2026, \url{https://doi.org/10.5281/zenodo.24156239}.
 
 \bibitem{SS} D.~Stanford and L.~Susskind, \emph{Complexity and shock wave geometries}, \href{https://arxiv.org/abs/1406.2678}{arXiv:1406.2678}.
 
@@ -788,7 +793,7 @@ $r$ & largest rank of the derivative of $\Lambda$ & \mbox{\hyperref[sec:dim]{\S\
 $\Pn$, $X$, $Y$, $Z$ & Pauli strings on $n$ qubits and Pauli letters & \mbox{\hyperref[sec:dim]{\S\ref*{sec:dim}}} & \mbox{\hyperref[ntn:Pn]{p.~\pageref*{ntn:Pn}}}\\
 $\mathcal W(e)$ & nine strings on $e$ with two non-identity letters & \mbox{\hyperref[sec:dim]{\S\ref*{sec:dim}}} & \mbox{\hyperref[ntn:We]{p.~\pageref*{ntn:We}}}\\
 $\sigma$ & element of $\mathcal W(e_t)$, a direction of variation of gate $t$ & \mbox{\hyperref[sec:dim]{\S\ref*{sec:dim}}} & \mbox{\hyperref[ntn:We]{p.~\pageref*{ntn:We}}}\\
-$U_t$, $A_{t,\sigma}$, $R_t$ & $h_t\cdots h_T$; tangent string $U_t^{\dg}\sigma U_t$; $V_t^{\dg}WV_t$ & \mbox{\hyperref[sec:dim]{\S\ref*{sec:dim}}} & \mbox{\hyperref[ntn:A]{p.~\pageref*{ntn:A}}}\\
+$U_t$, $A_{t,\sigma}$, $R_t$ & $h_t\cdots h_T$; tangent string $U_t^{\dg}\sigma U_t$; $V_t^{\dg}WV_t$ & \mbox{\hyperref[sec:dim]{\S\ref*{sec:dim}}} \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:A]{p.~\pageref*{ntn:A}}}\\
 $S_s$ & Pauli string carried by the gates & \mbox{\hyperref[sec:dim]{\S\ref*{sec:dim}}} & \mbox{\hyperref[ntn:S]{p.~\pageref*{ntn:S}}}\\
 (U), (L) & the two laws of Clifford data & \mbox{\hyperref[sec:strings]{\S\ref*{sec:strings}}} & \mbox{\hyperref[ntn:laws]{p.~\pageref*{ntn:laws}}}\\
 $a$ & starting time of a carried string & \mbox{\hyperref[sec:strings]{\S\ref*{sec:strings}}} & \mbox{\hyperref[ntn:a]{p.~\pageref*{ntn:a}}}\\
@@ -847,12 +852,17 @@ $\nu_0$ & number of blocks & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} &
 $a_t$, $\mathsf K$, $\mathsf S$, $\mathsf B$ & selection indicators, their number, the selected operator and its bound & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:at]{p.~\pageref*{ntn:at}}}\\
 $\lambda=\vartheta n$, $\Psi$, $\mathsf H$, $\mathsf A$ & tilt, soft maximal eigenvalue and the operators of the selection & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:Psi]{p.~\pageref*{ntn:Psi}}}\\
 $b_t$ & indicator of the first test & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:bt]{p.~\pageref*{ntn:bt}}}\\
+$y_t$ & trace test for the second selection & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:yt]{p.~\pageref*{ntn:yt}}}\\
+$p_t$ & bound $\ell_t/48$ on the conditional probability of rejection & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:pt]{p.~\pageref*{ntn:pt}}}\\
 $\ell_t$ & increase of a log determinant & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:lt]{p.~\pageref*{ntn:lt}}}\\
 $\mathcal L$, $\Gamma(\mathcal F)$, $\partial_{t,\sigma}$ & selected Laplacian, its square of the gradient, derivative in a direction & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:LG]{p.~\pageref*{ntn:LG}}}\\
+$f_M$, $E_M$ & test function of a test operator and the operator in its derivative & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:fM]{p.~\pageref*{ntn:fM}}}\\
+$\kappa_0$ & the constant $\sqrt2/3$ & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:kappa0]{p.~\pageref*{ntn:kappa0}}}\\
 $\mathcal M$ & finite set of test operators & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:Mset]{p.~\pageref*{ntn:Mset}}}\\
 $a'_t$, $\mathsf K'$, $\mathsf k$, $\nu$ & indicators after both tests, their number, a threshold and the failure probability & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:kk]{p.~\pageref*{ntn:kk}}}\\
 $\beta$, $\mathcal F$, $\rho_M$, $\mathcal H$ & parameter, soft maximum, its weights and its tail & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:betaF]{p.~\pageref*{ntn:betaF}}}\\
 $\mathcal V_r$ & net of circuits of $r$ gates & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:net]{p.~\pageref*{ntn:net}}}\\
+$C'_\varepsilon$ & constant in the size of the net of circuits & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:net]{p.~\pageref*{ntn:net}}}\\
 $C$, $c$, $C_0$, $c_0$, $c_\varepsilon$ & positive constants & \mbox{\hyperref[sec:results]{\S\ref*{sec:results}}} & \mbox{\hyperref[ntn:Ceps]{p.~\pageref*{ntn:Ceps}}}\\
 $R$, $\varphi$, $N$, $U$, $S$, $h_0$ & a number of gates, a parametrisation of the circuits with $R$ gates and the sets of the proof of Lemma \ref{lem:rank} & \mbox{\hyperref[sec:dim]{\S\ref*{sec:dim}}} & \mbox{\hyperref[ntn:phiN]{p.~\pageref*{ntn:phiN}}}\\
 $\psi$ & a state vector & \mbox{\hyperref[sec:gossip]{\S\ref*{sec:gossip}}} & \mbox{\hyperref[ntn:cG]{p.~\pageref*{ntn:cG}}}\\
@@ -861,6 +871,9 @@ $\mathsf H_r$, $\mathcal A_i$, $\Pi_0$, $C_0$, $\tilde{\mathsf H}$ & operators o
 $B_\tau$, $\beta_0$, $\mathsf T_\tau$, $\mathsf E$, $\mathsf U_\tau$, $\mathsf K_0$, $v$, $\zeta$, $g$ & density and operators in the Golden--Thompson estimate and its small parameters & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:Btau]{p.~\pageref*{ntn:Btau}}}\\
 $\mathsf T_e$ & average of $QAQ$ over the strings of weight two on $e$ & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:Te]{p.~\pageref*{ntn:Te}}}\\
 $\mathsf Z$ & number of indices which pass the first test and fail the second & \mbox{\hyperref[sec:approx]{\S\ref*{sec:approx}}} & \mbox{\hyperref[ntn:Zrej]{p.~\pageref*{ntn:Zrej}}}\\
+$a_0$, $a'$, $b'$ & two-letter strings on the pair $e_s$ in the return estimate & \mbox{\hyperref[sec:strings]{\S\ref*{sec:strings}}} & \mbox{\hyperref[ntn:azero]{p.~\pageref*{ntn:azero}}}\\
+$\supp$ & set of qubits on which a string or operator acts non-trivially & \mbox{\hyperref[sec:strings]{\S\ref*{sec:strings}}} & \mbox{\hyperref[ntn:supp]{p.~\pageref*{ntn:supp}}}\\
+$g_1$, $g_M$, $f_k$, $J_k$ & kept gates, their pairs and the qubits met by the first $k$ pairs & \mbox{\hyperref[sec:gossip]{\S\ref*{sec:gossip}}} & \mbox{\hyperref[ntn:kept]{p.~\pageref*{ntn:kept}}}\\
 \end{longtable}
 \endgroup
 
